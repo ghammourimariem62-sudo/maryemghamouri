@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maryem Ghamouri | Data Science &amp; AI Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              900: '#0f294a',
+              800: '#163d6b',
+            },
+            teal: {
+              700: '#0d6e6e',
+              800: '#0a5858',
+              50: '#e6f4f4',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-teal-700 selection:text-white">
+
+  <!-- Top Navigation Bar -->
+  <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+      <a href="#" class="text-lg font-bold tracking-tight text-navy-900 hover:text-teal-700 transition-colors">
+        Maryem Ghamouri
+      </a>
+      <ul class="flex flex-wrap items-center gap-5 sm:gap-7 text-sm font-medium text-slate-600">
+        <li><a href="#about" class="hover:text-teal-700 transition-colors">About</a></li>
+        <li><a href="#projects" class="hover:text-teal-700 transition-colors">Projects</a></li>
+        <li><a href="#education" class="hover:text-teal-700 transition-colors">Education</a></li>
+        <li><a href="#skills" class="hover:text-teal-700 transition-colors">Skills</a></li>
+        <li><a href="#contact" class="hover:text-teal-700 transition-colors">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="bg-gradient-to-br from-navy-900 to-navy-800 text-white py-16 sm:py-24 px-4 sm:px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="inline-flex items-center gap-2 bg-white/10 border border-white/15 text-slate-200 text-xs sm:text-sm font-semibold px-3.5 py-1.5 rounded-full mb-5">
+        <span class="w-2 h-2 rounded-full bg-teal-400"></span>
+        Budapest, Hungary &bull; Seeking Data Science &amp; AI Internship Opportunities
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-bold tracking-tight leading-tight mb-3">
+        Maryem Ghamouri
+      </h1>
+      <p class="text-lg sm:text-xl font-medium text-teal-200 mb-4">
+        MSc Data Science Student | AI &amp; Big Data Specialist
+      </p>
+      <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed mb-8">
+        Building data-driven intelligence through machine learning, computer vision, and scalable data engineering at Eötvös Loránd University (ELTE).
+      </p>
+      <div class="flex flex-wrap items-center gap-3 sm:gap-4">
+        <a href="https://www.linkedin.com/in/maryem-ghamouri-466a53270" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-sm font-semibold shadow-sm transition-all">
+          LinkedIn Profile
+        </a>
+        <a href="mailto:ghammourimariem62@gmail.com"
+           class="inline-flex items-center justify-center px-5 py-3 rounded-xl border border-white/30 hover:bg-white/10 text-white text-sm font-semibold transition-all">
+          Email Me
+        </a>
+        <button id="copy-bio-btn" type="button"
+                class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-white text-navy-900 hover:bg-slate-100 text-sm font-semibold shadow-sm transition-all cursor-pointer">
+          <svg class="w-4 h-4 text-teal-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+          <span id="copy-bio-label">Copy Bio for Mentor / CV</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-14 sm:py-16 space-y-16">
+
+    <!-- About Me / Professional Summary -->
+    <section id="about" class="scroll-mt-24">
+      <div class="flex items-center justify-between border-b-2 border-slate-200 pb-3 mb-6">
+        <h2 class="text-2xl font-bold text-navy-900">About Me &amp; Professional Summary</h2>
+      </div>
+      <div class="bg-white border border-slate-200 border-l-4 border-l-teal-700 rounded-2xl p-6 sm:p-8 shadow-sm">
+        <p id="professional-bio" class="text-slate-700 text-base sm:text-[17px] leading-relaxed">
+          My name is Maryem Ghamouri, and I am a Data Science and Artificial Intelligence graduate student currently based in Budapest, Hungary. I hold a National Bachelor's Degree in Computer Science specializing in Big Data and Data Analysis from the Higher Institute of Computer Science and Multimedia of Sfax in Tunisia. Throughout my undergraduate studies, I built a strong foundation in mathematics, statistics, algorithms, and large-scale data extraction and preprocessing. During my Bachelor's thesis at Sofrecom Tunisia, I developed a bimodal AI system for lie detection from interview videos that combined audio signal analysis with natural language processing and confidence scoring. Prior to that, I completed a data analysis and computer vision project at Omnilink in Tunis, where I tracked movement patterns and created heatmap visualizations to optimize physical space layouts. Today, I am pursuing my Master of Science in Data Science at Eötvös Loránd University (ELTE) Faculty of Informatics. My current coursework focuses on advanced data science models, scalable data infrastructures, data engineering, and the business and legal dimensions of AI systems. Technically, I specialize in Python, SQL, MySQL, and MongoDB, alongside machine learning and computer vision libraries such as TensorFlow, Scikit-Learn, OpenCV, Pandas, and NumPy. As a trilingual communicator fluent in Arabic, French, and English, I thrive in international, collaborative environments. At the moment, I am actively seeking an internship where I can apply my analytical and engineering skills to real-world data challenges. Looking ahead, my goal is to build a long-term career in Data Science and AI, designing reliable, data-driven solutions that create measurable impact.
+        </p>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="scroll-mt-24">
+      <div class="border-b-2 border-slate-200 pb-3 mb-6">
+        <h2 class="text-2xl font-bold text-navy-900">Featured Projects</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Project 1 -->
+        <article class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-7 shadow-sm hover:shadow-md transition-shadow flex flex-col">
+          <span class="text-xs font-semibold uppercase tracking-wider text-teal-700 mb-2">
+            Sofrecom Tunisia &bull; Sfax, Tunisia &bull; Feb 2025 – June 2025
+          </span>
+          <h3 class="text-xl font-bold text-navy-900 mb-3 leading-snug">
+            Bachelor's Thesis — Lie Detection from Interview Videos
+          </h3>
+          <ul class="list-disc pl-5 space-y-2 text-slate-600 text-sm sm:text-base mb-6">
+            <li>Built a bimodal AI system combining vocal/audio analysis and textual transcription analysis of candidate interviews.</li>
+            <li>Executed data extraction, preprocessing, and multimodal feature engineering.</li>
+            <li>Computed a confidence score comparing audio and text analyses against transcriptions to evaluate prediction reliability.</li>
+          </ul>
+          <div class="mt-auto pt-3 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 text-xs font-semibold">Python</span>
+            <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 text-xs font-semibold">Multimodal AI</span>
+            <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 text-xs font-semibold">NLP</span>
+            <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 text-xs font-semibold">Audio Processing</span>
+            <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 text-xs font-semibold">Feature Engineering</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-7 shadow-sm hover:shadow-md transition-shadow flex flex-col">
+          <span class="text-xs font-semibold uppercase tracking-wider text-teal-700 mb-2">
+            Omnilink &bull; El Ghazala, Ariana, Tunis &bull; July 2024 – Sept 2024
+          </span>
+          <h3 class="text-xl font-bold text-navy-900 mb-3 leading-snug">
+            Course Project — Optimizing Space Layout Through Computer Vision &amp; Data Analysis
+          </h3>
+          <ul class="list-disc pl-5 space-y-2 text-slate-600 text-sm sm:text-base mb-6">
+            <li>Applied computer vision techniques to analyze video data and detect human movement patterns.</li>
+            <li>Designed spatial optimization algorithms and generated heatmap visualizations to improve physical floor layouts.</li>
+          </ul>
+          <div class="mt-auto pt-3 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 text-xs font-semibold">Computer Vision</span>
+            <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 text-xs font-semibold">OpenCV</span>
+            <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 text-xs font-semibold">Data Analysis</span>
+            <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 text-xs font-semibold">Optimization</span>
+            <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 text-xs font-semibold">Heatmaps</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education & Training -->
+    <section id="education" class="scroll-mt-24">
+      <div class="border-b-2 border-slate-200 pb-3 mb-6">
+        <h2 class="text-2xl font-bold text-navy-900">Education &amp; Training</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- MSc -->
+        <article class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-7 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <span class="text-xs font-semibold uppercase tracking-wider text-teal-700">Sept 2026 – Present</span>
+            <span class="text-xs font-medium bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md">120 ECTS &bull; EQF Level 7</span>
+          </div>
+          <h3 class="text-xl font-bold text-navy-900 mb-1">MSc in Data Science</h3>
+          <p class="text-sm font-semibold text-slate-700 mb-3">
+            Eötvös Loránd University (ELTE), Faculty of Informatics &bull; Budapest, Hungary
+          </p>
+          <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+            Focus areas: Data science models &amp; services, applied math/stats/computing for data infrastructures, data engineering/hygiene/security, and business/economic/legal/social context of AI.
+          </p>
+        </article>
+
+        <!-- BSc -->
+        <article class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-7 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <span class="text-xs font-semibold uppercase tracking-wider text-teal-700">Sept 2022 – June 2025</span>
+            <span class="text-xs font-medium bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md">180 ECTS &bull; EQF Level 6</span>
+          </div>
+          <h3 class="text-xl font-bold text-navy-900 mb-1">National Bachelor's Degree in Computer Science: Big Data and Data Analysis</h3>
+          <p class="text-sm font-semibold text-slate-700 mb-3">
+            Higher Institute of Computer Science and Multimedia of Sfax &bull; Sfax, Tunisia
+          </p>
+          <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+            Focus areas: Mathematics, large-scale data extraction &amp; preprocessing, complex data insight generation, and data-driven analytical reasoning.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Technical Skills & Languages -->
+    <section id="skills" class="scroll-mt-24">
+      <div class="border-b-2 border-slate-200 pb-3 mb-6">
+        <h2 class="text-2xl font-bold text-navy-900">Technical Skills &amp; Languages</h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+          <h3 class="text-base font-bold text-navy-900 mb-2">Programming &amp; Databases</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Python, PHP, SQL, MySQL, MongoDB</p>
+        </div>
+
+        <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+          <h3 class="text-base font-bold text-navy-900 mb-2">AI, ML &amp; Data Libraries</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">TensorFlow, Scikit-Learn, OpenCV, Pandas, NumPy</p>
+        </div>
+
+        <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+          <h3 class="text-base font-bold text-navy-900 mb-2">Core &amp; Mathematical Foundations</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Algorithms &amp; Data Structures, Linear Algebra, Mathematical Analysis, Scientific Experimentation</p>
+        </div>
+
+        <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+          <h3 class="text-base font-bold text-navy-900 mb-2">Languages</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Arabic (Native), French (Fluent), English (B2)</p>
+        </div>
+
+        <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm sm:col-span-2">
+          <h3 class="text-base font-bold text-navy-900 mb-2">Interests</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Traveling &amp; Cultural Exploration, Sports, Meditation</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="scroll-mt-24">
+      <div class="border-b-2 border-slate-200 pb-3 mb-6">
+        <h2 class="text-2xl font-bold text-navy-900">Contact</h2>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 text-sm">
+          <div>
+            <span class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">Personal Email</span>
+            <a href="mailto:ghammourimariem62@gmail.com" class="font-medium text-teal-700 hover:underline break-all">
+              ghammourimariem62@gmail.com
+            </a>
+          </div>
+          <div>
+            <span class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">University Email (ELTE)</span>
+            <a href="mailto:oybheu@INF.ELTE.HU" class="font-medium text-teal-700 hover:underline break-all">
+              oybheu@INF.ELTE.HU
+            </a>
+          </div>
+          <div>
+            <span class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">Phone</span>
+            <a href="tel:+36705813485" class="font-medium text-slate-800 hover:text-teal-700">
+              +36 70 581 3485
+            </a>
+          </div>
+          <div>
+            <span class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/maryem-ghamouri-466a53270" target="_blank" rel="noopener noreferrer" class="font-medium text-teal-700 hover:underline break-all">
+              www.linkedin.com/in/maryem-ghamouri-466a53270
+            </a>
+          </div>
+          <div>
+            <span class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">Location</span>
+            <span class="font-medium text-slate-800">Budapest, Hungary</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-navy-900 text-slate-300 py-8 px-4 sm:px-6">
+    <div class="max-w-5xl mx-auto text-center text-sm">
+      <p>&copy; 2026 Maryem Ghamouri. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Clipboard Copy Interaction -->
+  <script>
+    (function () {
+      const copyBtn = document.getElementById('copy-bio-btn');
+      const copyLabel = document.getElementById('copy-bio-label');
+      const bioEl = document.getElementById('professional-bio');
+
+      if (!copyBtn || !copyLabel || !bioEl) return;
+
+      copyBtn.addEventListener('click', function () {
+        const text = bioEl.textContent.trim().replace(/\s+/g, ' ');
+        const tempInput = document.createElement('textarea');
+        tempInput.value = text;
+        tempInput.setAttribute('readonly', '');
+        tempInput.style.position = 'fixed';
+        tempInput.style.opacity = '0';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+
+        try {
+          document.execCommand('copy');
+          const originalText = copyLabel.textContent;
+          copyLabel.textContent = 'Copied to Clipboard!';
+          copyBtn.classList.add('ring-2', 'ring-teal-400');
+          setTimeout(function () {
+            copyLabel.textContent = originalText;
+            copyBtn.classList.remove('ring-2', 'ring-teal-400');
+          }, 2200);
+        } catch (err) {
+          copyLabel.textContent = 'Select text below to copy';
+        } finally {
+          document.body.removeChild(tempInput);
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>
